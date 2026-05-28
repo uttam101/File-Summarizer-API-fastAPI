@@ -1,0 +1,11 @@
+This is a simple text file for testing purposes.
+
+
+It contains multiple lines of text, and some of the lines are intentionally left blank.
+
+
+
+The purpose of this file is to serve as an example for the File Summarizer API, allowing us to test the functionality of summarizing text content effectively.
+
+
+bye.
